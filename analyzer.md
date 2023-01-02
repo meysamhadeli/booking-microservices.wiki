@@ -1,0 +1,1 @@
+[JosefPihrt/Roslynator](https://github.com/JosefPihrt/Roslynator)
