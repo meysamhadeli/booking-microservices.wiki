@@ -1,1 +1,2 @@
 [aspnet-api-versioning-sample](https://github.com/dotnet/aspnet-api-versioning/tree/main/examples/AspNetCore/WebApi)
+[MicroElements.Swashbuckle.FluentValidation](https://github.com/micro-elements/MicroElements.Swashbuckle.FluentValidation)
