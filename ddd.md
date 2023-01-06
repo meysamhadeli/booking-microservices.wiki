@@ -1,1 +1,1 @@
-[ardalis/DDD-NoDuplicates](https://github.com/ardalis/DDD-NoDuplicates)
+- [ardalis/DDD-NoDuplicates](https://github.com/ardalis/DDD-NoDuplicates)
