@@ -1,1 +1,1 @@
-[JosefPihrt/Roslynator](https://github.com/JosefPihrt/Roslynator)
+- [JosefPihrt/Roslynator](https://github.com/JosefPihrt/Roslynator)
