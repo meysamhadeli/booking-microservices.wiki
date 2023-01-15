@@ -1,1 +1,2 @@
 - [ardalis/DDD-NoDuplicates](https://github.com/ardalis/DDD-NoDuplicates)
+- [MessageBusTestingInMemHarness](https://github.com/pdevito3/MessageBusTestingInMemHarness)
