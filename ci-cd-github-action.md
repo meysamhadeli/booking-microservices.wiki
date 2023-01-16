@@ -2,3 +2,6 @@
 - [Conventional Commits: A Better Way](https://medium.com/neudesic-innovation/conventional-commits-a-better-way-78d6785c2e08)
 - [GitHub actions example for automatic release drafts and changelog.md creation](https://johanneskonings.dev/github/2021/02/28/github_automatic_releases_and-changelog/)
 - [Stop writing your changelogs manually](https://tiagomichaelsousa.dev/articles/stop-writing-your-changelogs-manually) :star:
+- [semantic-release/semantic-release](https://github.com/semantic-release/semantic-release)
+- [release-drafter/release-drafter](https://github.com/release-drafter/release-drafter)
+- [googleapis/release-please](https://github.com/googleapis/release-please)
