@@ -1,0 +1,1 @@
+- [gitpod-samples/template-nix](https://github.com/gitpod-samples/template-nix)
