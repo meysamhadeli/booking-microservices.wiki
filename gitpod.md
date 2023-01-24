@@ -1,1 +1,2 @@
 - [gitpod-samples/template-dotnet-core-cli-csharp](https://github.com/gitpod-samples/template-dotnet-core-cli-csharp)
+- [gitpod-samples/demo-kubectl-with-gitpod](https://github.com/gitpod-samples/demo-kubectl-with-gitpod)
