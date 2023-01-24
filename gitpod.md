@@ -1,1 +1,1 @@
-- [gitpod-samples/template-nix](https://github.com/gitpod-samples/template-nix)
+- [gitpod-samples/template-dotnet-core-cli-csharp](https://github.com/gitpod-samples/template-dotnet-core-cli-csharp)
