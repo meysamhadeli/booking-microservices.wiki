@@ -6,3 +6,4 @@
 - [release-drafter/release-drafter](https://github.com/release-drafter/release-drafter)
 - [googleapis/release-please](https://github.com/googleapis/release-please)
 - [How to build and push Docker image with GitHub actions?](https://event-driven.io/en/how_to_buid_and_push_docker_image_with_github_actions/)
+- [Configure CI/CD for your application](https://docs.docker.com/language/golang/configure-ci-cd/)
