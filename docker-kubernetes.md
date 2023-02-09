@@ -2,4 +2,6 @@
 - [Kubernetes ConfigMaps with .NET Core](https://www.mrjamiebowman.com/software-development/dotnet/kubernetes-configmaps-with-net-core/)
 - [Kubernetes Ingress Tutorial for Beginners | simply explained | Kubernetes Tutorial 22](https://www.youtube.com/watch?v=80Ew_fsV4rM&t=359s)
 - [Set up Ingress on Minikube with the NGINX Ingress Controller](https://kubernetes.io/docs/tasks/access-application-cluster/ingress-minikube/)
+- [ubuntu-wsl2-systemd-script](https://github.com/DamionGans/ubuntu-wsl2-systemd-script)
+- [k3s: Lightweight Kubernetes](https://k3s.io/)
 - [/etc/rancher/k3s/k3s.yaml is world readable](https://github.com/k3s-io/k3s/issues/389)
