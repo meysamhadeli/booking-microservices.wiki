@@ -1,1 +1,3 @@
+- [Kubernetes Crash Course for Absolute Beginners [NEW]](https://www.youtube.com/watch?v=s_o8dwzRlu4&t=2846s)
 - [Kubernetes ConfigMaps with .NET Core](https://www.mrjamiebowman.com/software-development/dotnet/kubernetes-configmaps-with-net-core/)
+- [Kubernetes Ingress Tutorial for Beginners | simply explained | Kubernetes Tutorial 22](https://www.youtube.com/watch?v=80Ew_fsV4rM&t=359s)
