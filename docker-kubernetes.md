@@ -4,5 +4,5 @@
 - [Set up Ingress on Minikube with the NGINX Ingress Controller](https://kubernetes.io/docs/tasks/access-application-cluster/ingress-minikube/)
 - [ubuntu-wsl2-systemd-script](https://github.com/DamionGans/ubuntu-wsl2-systemd-script)
 - [k3s: Lightweight Kubernetes](https://k3s.io/)
-- [/etc/rancher/k3s/k3s.yaml is world readable](https://github.com/k3s-io/k3s/issues/389)
+- [k3s kubeconfig](https://github.com/k3s-io/k3s/issues/389)
 - [Setup NGINX Ingress Controller](https://docs.rancherdesktop.io/how-to-guides/setup-NGINX-Ingress-Controller/)
