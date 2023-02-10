@@ -5,4 +5,5 @@
 - [ubuntu-wsl2-systemd-script](https://github.com/DamionGans/ubuntu-wsl2-systemd-script)
 - [k3s kubeconfig](https://github.com/k3s-io/k3s/issues/389)
 - [Setup NGINX Ingress Controller](https://docs.rancherdesktop.io/how-to-guides/setup-NGINX-Ingress-Controller/)
-- [How to secure applications running on Kubernetes (SSL/TLS Certificates)?](https://medium.com/avmconsulting-blog/how-to-secure-applications-on-kubernetes-ssl-tls-certificates-8f7f5751d788)
+- [Ingress - tls](https://kubernetes.io/docs/concepts/services-networking/ingress/)
+- [Create a Kubernetes TLS Ingress from scratch in Minikube](https://www.youtube.com/watch?v=7K0gAYmWWho)
