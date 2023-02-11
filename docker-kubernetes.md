@@ -4,7 +4,7 @@
 - [Set up Ingress on Minikube with the NGINX Ingress Controller](https://kubernetes.io/docs/tasks/access-application-cluster/ingress-minikube/)
 - [ubuntu-wsl2-systemd-script](https://github.com/DamionGans/ubuntu-wsl2-systemd-script)
 - [k3s kubeconfig](https://github.com/k3s-io/k3s/issues/389)
-- [Error: Kubernetes cluster unreachable: Get "http://localhost:8080/version?](https://stackoverflow.com/questions/63066604/error-kubernetes-cluster-unreachable-get-http-localhost8080-versiontimeou)
+- [Fix Error: Kubernetes cluster unreachable: Get "http://localhost:8080/version?](https://stackoverflow.com/questions/63066604/error-kubernetes-cluster-unreachable-get-http-localhost8080-versiontimeou)
 - [Setup NGINX Ingress Controller](https://docs.rancherdesktop.io/how-to-guides/setup-NGINX-Ingress-Controller/)
 - [Ingress - TLS](https://kubernetes.io/docs/concepts/services-networking/ingress/)
 - [Create a Kubernetes TLS Ingress from scratch in Minikube](https://www.youtube.com/watch?v=7K0gAYmWWho)
