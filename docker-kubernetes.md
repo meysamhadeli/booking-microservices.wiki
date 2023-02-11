@@ -8,4 +8,4 @@
 - [Setup NGINX Ingress Controller](https://docs.rancherdesktop.io/how-to-guides/setup-NGINX-Ingress-Controller/)
 - [Ingress - TLS](https://kubernetes.io/docs/concepts/services-networking/ingress/)
 - [Create a Kubernetes TLS Ingress from scratch in Minikube](https://www.youtube.com/watch?v=7K0gAYmWWho)
-- [Fix Error installing Cert-manager, ServiceAccount cert-manager-cainjector already exist](https://github.com/cert-manager/cert-manager/issues/2540)
+- [Installing cert-manager in your Kubernetes cluster](https://www.ibm.com/docs/en/app-connect/containers_cd?topic=kubernetes-installing-cert-manager-in-your-cluster)
