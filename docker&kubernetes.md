@@ -10,3 +10,4 @@
 - [Installing cert-manager in your Kubernetes cluster](https://www.ibm.com/docs/en/app-connect/containers_cd?topic=kubernetes-installing-cert-manager-in-your-cluster)
 - [Self signed Kubernetes SSL certificate // easy guide](https://www.youtube.com/watch?v=IQ3G8Z1myMw)
 - [Automatically Provision TLS Certificates in K8s with cert-manager](https://www.youtube.com/watch?v=JJTJfl-V_UM)
+- [How to use Traefik as a Reverse Proxy in Kubernetes? // Ingress Controller Tutorial](https://www.youtube.com/watch?v=n5dpQLqOfqM)
