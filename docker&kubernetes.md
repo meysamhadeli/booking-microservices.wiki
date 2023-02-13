@@ -11,3 +11,4 @@
 - [Self signed Kubernetes SSL certificate // easy guide](https://www.youtube.com/watch?v=IQ3G8Z1myMw)
 - [Automatically Provision TLS Certificates in K8s with cert-manager](https://www.youtube.com/watch?v=JJTJfl-V_UM)
 - [How to use Traefik as a Reverse Proxy in Kubernetes? // Ingress Controller Tutorial](https://www.youtube.com/watch?v=n5dpQLqOfqM)
+- [Identity Server and NGINX Ingress Controller in Kubernetes](https://medium.com/@christopherlenard/identity-server-and-nginx-ingress-controller-in-kubernetes-7146c22a2466)
