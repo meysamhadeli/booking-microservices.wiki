@@ -3,6 +3,7 @@
 - [Kubernetes Ingress Tutorial for Beginners | simply explained | Kubernetes Tutorial 22](https://www.youtube.com/watch?v=80Ew_fsV4rM&t=359s)
 - [Set up Ingress on Minikube with the NGINX Ingress Controller](https://kubernetes.io/docs/tasks/access-application-cluster/ingress-minikube/)
 - [How to enable systemd in Ubuntu WSL](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#4-configure-ubuntu)
+- [k3s](https://k3s.io/)
 - [k3s kubeconfig](https://github.com/k3s-io/k3s/issues/389)
 - [Setup NGINX Ingress Controller](https://docs.rancherdesktop.io/how-to-guides/setup-NGINX-Ingress-Controller/)
 - [Ingress - TLS](https://kubernetes.io/docs/concepts/services-networking/ingress/)
