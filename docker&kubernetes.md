@@ -6,6 +6,7 @@
 - [Kubernetes Ingress Tutorial for Beginners | simply explained | Kubernetes Tutorial 22](https://www.youtube.com/watch?v=80Ew_fsV4rM&t=359s)
 - [Set up Ingress on Minikube with the NGINX Ingress Controller](https://kubernetes.io/docs/tasks/access-application-cluster/ingress-minikube/)
 - [Setup NGINX Ingress Controller](https://docs.rancherdesktop.io/how-to-guides/setup-NGINX-Ingress-Controller/)
+- [Installing NGINX Ingress Controller](https://docs.k0sproject.io/v1.25.4+k0s.0/examples/nginx-ingress/)
 - [Ingress - TLS](https://kubernetes.io/docs/concepts/services-networking/ingress/)
 - [Create a Kubernetes TLS Ingress from scratch in Minikube](https://www.youtube.com/watch?v=7K0gAYmWWho)
 - [Installing cert-manager in your Kubernetes cluster](https://www.ibm.com/docs/en/app-connect/containers_cd?topic=kubernetes-installing-cert-manager-in-your-cluster)
