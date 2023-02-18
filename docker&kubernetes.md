@@ -17,4 +17,5 @@
 - [Identity Server and NGINX Ingress Controller in Kubernetes](https://medium.com/@christopherlenard/identity-server-and-nginx-ingress-controller-in-kubernetes-7146c22a2466)
 - [IdentityServer Deployment on Kubernetes](https://docs.abp.io/en/commercial/latest/guides/identityserver-deployment)
 - [Deploy MetalLB in Kubernetes | Load Balancing solution](https://www.youtube.com/watch?v=LMOYOtzpoXg)
-- [Configuring Traefik to Ingress for Kubernetes](https://docs.technotim.live/posts/k3s-traefik-rancher/)
+- [Traefik v2 | Part 1 | How to deploy in Kubernetes](https://www.youtube.com/watch?v=dEAtD9PVr_Q)
+- [Configuring Traefik 2 Ingress for Kubernetes](https://docs.technotim.live/posts/k3s-traefik-rancher/)
