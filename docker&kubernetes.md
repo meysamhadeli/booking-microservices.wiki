@@ -3,6 +3,7 @@
 - [How to enable systemd in Ubuntu WSL](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#4-configure-ubuntu)
 - [k3s](https://k3s.io/)
 - [k3s kubeconfig](https://github.com/k3s-io/k3s/issues/389)
+- [Install and Use Helm 3 on Kubernetes Cluster](https://computingforgeeks.com/install-and-use-helm-3-on-kubernetes-cluster/)
 - [Kubernetes Ingress Tutorial for Beginners | simply explained | Kubernetes Tutorial 22](https://www.youtube.com/watch?v=80Ew_fsV4rM&t=359s)
 - [Set up Ingress on Minikube with the NGINX Ingress Controller](https://kubernetes.io/docs/tasks/access-application-cluster/ingress-minikube/)
 - [Setup NGINX Ingress Controller](https://docs.rancherdesktop.io/how-to-guides/setup-NGINX-Ingress-Controller/)
@@ -16,3 +17,4 @@
 - [Identity Server and NGINX Ingress Controller in Kubernetes](https://medium.com/@christopherlenard/identity-server-and-nginx-ingress-controller-in-kubernetes-7146c22a2466)
 - [IdentityServer Deployment on Kubernetes](https://docs.abp.io/en/commercial/latest/guides/identityserver-deployment)
 - [Deploy MetalLB in Kubernetes | Load Balancing solution](https://www.youtube.com/watch?v=LMOYOtzpoXg)
+- [Configuring Traefik to Ingress for Kubernetes](https://docs.technotim.live/posts/k3s-traefik-rancher/)
