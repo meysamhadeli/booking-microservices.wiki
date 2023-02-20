@@ -1,5 +1,7 @@
 - [Kubernetes Crash Course for Absolute Beginners [NEW]](https://www.youtube.com/watch?v=s_o8dwzRlu4&t=2846s)
 - [How to enable systemd in Ubuntu WSL](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#4-configure-ubuntu)
+- [minikube start](https://minikube.sigs.k8s.io/docs/start/)
+- [Minikube with ingress example not working](https://stackoverflow.com/questions/58561682/minikube-with-ingress-example-not-working)
 - [k3s](https://k3s.io/)
 - [k3s_helm_install.sh](https://gist.github.com/icebob/958b6aeb0703dc24f436ee8945f0794f)
 - [Install and Use Helm 3 on Kubernetes Cluster](https://computingforgeeks.com/install-and-use-helm-3-on-kubernetes-cluster/)
