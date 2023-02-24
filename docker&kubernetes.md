@@ -17,7 +17,6 @@
 - [Automatically Provision TLS Certificates in K8s with cert-manager](https://www.youtube.com/watch?v=JJTJfl-V_UM)
 - [How to use Traefik as a Reverse Proxy in Kubernetes? // Ingress Controller Tutorial](https://www.youtube.com/watch?v=n5dpQLqOfqM)
 - [Identity Server and NGINX Ingress Controller in Kubernetes](https://medium.com/@christopherlenard/identity-server-and-nginx-ingress-controller-in-kubernetes-7146c22a2466)
-- [IdentityServer Deployment on Kubernetes](https://docs.abp.io/en/commercial/latest/guides/identityserver-deployment)
 - [Deploy MetalLB in Kubernetes | Load Balancing solution](https://www.youtube.com/watch?v=LMOYOtzpoXg)
 - [Traefik v2 | Part 1 | How to deploy in Kubernetes](https://www.youtube.com/watch?v=dEAtD9PVr_Q)
 - [Traefik v2 | Part 2 | Creating IngressRoutes](https://www.youtube.com/watch?v=6_wRqKmx7QU&t=7s)
