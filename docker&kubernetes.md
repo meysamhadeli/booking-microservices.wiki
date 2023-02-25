@@ -25,4 +25,3 @@
 - [Traefik v2 | Part 4 | Exploring Middlewares](https://www.youtube.com/watch?v=O1YeaEW3Tms)
 - [Traefik v2 | Part 5 | Exposing Dashboard](https://www.youtube.com/watch?v=klFwSx5m87I)
 - [Traefik v2 | Part 6 | Weighted Round Robin](https://www.youtube.com/watch?v=PVf2nxQXp-E)
-- [Configuring Traefik 2 Ingress for Kubernetes](https://docs.technotim.live/posts/k3s-traefik-rancher/)
