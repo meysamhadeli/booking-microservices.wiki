@@ -3,7 +3,6 @@
 - [minikube start](https://minikube.sigs.k8s.io/docs/start/)
 - [Minikube with ingress example not working](https://stackoverflow.com/questions/58561682/minikube-with-ingress-example-not-working)
 - [k3s](https://k3s.io/)
-- [k3s_helm_install.sh](https://gist.github.com/icebob/958b6aeb0703dc24f436ee8945f0794f)
 - [Install and Use Helm 3 on Kubernetes Cluster](https://computingforgeeks.com/install-and-use-helm-3-on-kubernetes-cluster/)
 - [Kubernetes ConfigMaps with .NET Core](https://www.mrjamiebowman.com/software-development/dotnet/kubernetes-configmaps-with-net-core/)
 - [Kubernetes Ingress Tutorial for Beginners | simply explained | Kubernetes Tutorial 22](https://www.youtube.com/watch?v=80Ew_fsV4rM&t=359s)
